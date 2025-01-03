@@ -4,6 +4,18 @@ Ouvrir la page suivante :
 
 https://sql.js.org/examples/GUI/
 
+
+<img width="1356" alt="image" src="https://github.com/user-attachments/assets/a076944d-6726-441d-bf9e-34576108dfec" />
+
+Dans la zone de texte intitulée "Enter some sql", effacez tout le contenu.
+Il doit vous rester l'interface suivante:
+
+<img width="1120" alt="image" src="https://github.com/user-attachments/assets/ca5ea7bf-1085-460f-bc2a-715d35f49fbc" />
+
+
+Copier-coller le code ci-dessous dans la zone "Enter some sql"
+
+
 ```
 -- Création de la table client
 CREATE TABLE client (
@@ -296,3 +308,10 @@ INSERT INTO commande (numero_commande, date_commande, prix, titre_commande, refe
 
 ```
 
+
+Cliquez sur "Execute" 
+
+<img width="802" alt="image" src="https://github.com/user-attachments/assets/d9e180ae-c75d-4284-afc2-59bcf23ff4c3" />
+
+Il ne doit y avoir aucun message d'erreur qui s'affiche dans la zone blanche sous les boutons.
+Si un message s'affiche, c'est que vous vous êtes trompés dans votre Copier-coller, vous devez alors recommencer la procédure
