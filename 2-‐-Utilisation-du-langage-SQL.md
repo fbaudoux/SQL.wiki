@@ -4,7 +4,7 @@ Ouvrir la page suivante :
 
 https://sql.js.org/examples/GUI/
 
-
+```
 -- Création de la table client
 CREATE TABLE client (
     numero_client INT PRIMARY KEY,
@@ -294,5 +294,5 @@ INSERT INTO commande (numero_commande, date_commande, prix, titre_commande, refe
 (199, '2022-07-18', 475.00, 'Sèche-linge', 49, 4),
 (200, '2022-07-19', 50.00, 'Fer à repasser', 50, 4);
 
-
+```
 
