@@ -15,4 +15,4 @@ Vous pouvez désormais:
 Dans les tables, regardez bien le format des dates, vous allez devoir utiliser ce format pour écrire les requêtes suivantes :  
 
 * Ecrire et executer la requête qui permet de sélectionner les utilisateurs de plus de 30 ans.
-* Ecrire et executer la requête qui permet de sélectionner les commandes de l'année 2022.
+* Ecrire et executer la requête qui permet de sélectionner les commandes depuis 2023.
