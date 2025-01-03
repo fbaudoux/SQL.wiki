@@ -11,7 +11,7 @@ Vous pouvez désormais:
 * Ecrire et executer la requête qui permet de sélectionner les commandes entre 400 et 500 euros.
 
 
-Dans les tables, regarder bien le format des dates, vous allez devoir utiliser ce format pour écrire les requêtes suivantes :  
+Dans les tables, regardez bien le format des dates, vous allez devoir utiliser ce format pour écrire les requêtes suivantes :  
 
 * Ecrire et executer la requête qui permet de sélectionner les utilisateurs de plus de 30 ans.
 * Ecrire et executer la requête qui permet de sélectionner les commandes de l'année 2022.
