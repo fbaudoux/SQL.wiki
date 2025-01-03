@@ -9,6 +9,7 @@ Vous pouvez désormais:
 * Ecrire et executer la requête qui permet de sélectionner les commandes d'aspirateur.
 * Ecrire et executer la requête qui permet de sélectionner les commandes de plus de 200 euros.
 * Ecrire et executer la requête qui permet de sélectionner les commandes entre 400 et 500 euros.
+* Ecrire et executer la requête qui permet de sélectionner les commandes de cafetière ou de bouilloire 
 
 
 Dans les tables, regardez bien le format des dates, vous allez devoir utiliser ce format pour écrire les requêtes suivantes :  
