@@ -24,6 +24,7 @@ https://www.w3schools.com/sql/sql_sum.asp
 
 
 ### AVG
+Se familiariser avec la syntaxe de la fonction AVG. 
 https://www.w3schools.com/sql/sql_avg.asp
 
 * Ecrire et executer la requête SQL permettant de savoir le prix moyen de vente d'un congélateur
