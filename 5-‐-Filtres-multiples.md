@@ -6,5 +6,9 @@ Prenez quelques minutes pour prendre connaissance de la syntaxe des mots clé AN
 https://www.w3schools.com/sql/sql_and.asp
 
 
+* Ecrire et executer la requête qui permet de sélectionner les commandes de cafetière de l'année 2023
+* Ecrire et executer la requête qui permet de sélectionner les commandes de cafetière de l'année 2023
+
+
 
 
