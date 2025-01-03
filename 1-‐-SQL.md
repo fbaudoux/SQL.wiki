@@ -23,6 +23,5 @@ SQL est un langage essentiel pour la gestion des bases de données relationnelle
 ## Ressources
 
 - [Documentation officielle de SQL](https://www.w3schools.com/sql/)
-- [Tutoriel SQL](https://www.sql-tutorial.net/)
 - [SQL en 10 minutes](https://www.sqlzoo.net/)
 
