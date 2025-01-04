@@ -1,5 +1,3 @@
-# Présentation du Langage SQL
-
 ## Introduction
 
 SQL (Structured Query Language) est un langage standardisé utilisé pour gérer et manipuler des bases de données relationnelles. Il permet de créer, lire, mettre à jour et supprimer des données dans une base de données de manière efficace et structurée.
@@ -16,7 +14,6 @@ SQL (Structured Query Language) est un langage standardisé utilisé pour gérer
 - **Puissant :** SQL permet de réaliser des opérations complexes sur les données de manière efficace.
 - **Flexible :** SQL peut être utilisé pour gérer des bases de données de toutes tailles, des petites bases de données embarquées aux grandes bases de données d'entreprise.
 
-## Conclusion
 
 SQL est un langage essentiel pour la gestion des bases de données relationnelles. Il offre une grande flexibilité et puissance pour définir, manipuler et interroger les données. Que vous soyez un développeur, un administrateur de bases de données ou un analyste de données, la maîtrise de SQL est une compétence précieuse.
 
